@@ -581,3 +581,7 @@ src/
 The application runs at http://localhost:5173 when you run `npm run dev`.
 
 All changes will hot-reload automatically thanks to Vite's HMR.
+
+## License
+
+Licensed under [Business Source License 1.1](LICENSE) with an Additional Use Grant for Microsoft Corporation. See the [LICENSE](LICENSE) file for full details.

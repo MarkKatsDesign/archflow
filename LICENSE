@@ -7,8 +7,20 @@ Licensed Work: ArchFlow
 The Licensed Work is (c) 2025 Mark Kats.
 Additional Use Grant: You may use the Licensed Work for non-commercial,
 educational, and personal purposes only.
-For commercial use, you must obtain a license from
-the Licensor.
+For commercial use, you must obtain a license from the Licensor.
+
+Microsoft Corporation and its affiliates may make production use of the
+Licensed Work solely (a) for internal business purposes, including improving
+Solution Engineer workflows, and (b) for customer demonstrations,
+architectural discussions, and proof-of-concepts, including generating and
+exporting infrastructure-as-code artifacts (e.g., Terraform configuration and
+JSON templates) that are outputs of the Licensed Work.
+
+This grant does not permit Microsoft (or any third party) to: (i) offer the
+Licensed Work itself to third parties as a hosted service, managed service, or
+embedded product for a fee; or (ii) redistribute the Licensed Work's source or
+binaries externally (outside Microsoft and its contractors) except as required
+to contribute changes back to the public repository, if applicable.
 Change Date: 2029-01-17
 Change License: Apache License, Version 2.0
 
